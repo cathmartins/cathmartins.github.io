@@ -118,10 +118,13 @@ const PROJETOS = [
     conceito: { pt: "Identidade Visual", en: "Visual Identity" },
     texto: { pt: "Parágrafo sobre o projeto: o desafio, a ideia e o que foi entregue.", en: "A paragraph about the project: the challenge, the idea and what was delivered." } },
 
-  { slug: "maralto", nome: "Maralto", categoria: "branding", ano: "20XX", galeria: 4,
-    local: { pt: "Cidade, UF", en: "City, Brazil" },
-    conceito: { pt: "Identidade Visual", en: "Visual Identity" },
-    texto: { pt: "Parágrafo sobre o projeto: o desafio, a ideia e o que foi entregue.", en: "A paragraph about the project: the challenge, the idea and what was delivered." } },
+    { slug: "maralto", nome: "MARALTO", categoria: "branding", ano: "20XX", galeria: 4,
+    local: { pt: "Pontal do Paraná, PR", en: "Pontal do Paraná, Brazil" },
+    conceito: { pt: "Naming e Identidade Visual", en: "Naming & Visual Identity" },
+    texto: {
+      pt: "A MARALTO é um novo terminal de contêineres em Pontal do Paraná. O desafio era criar nome e identidade que afastassem o porto da imagem negativa que ele carregava, marcassem o início de uma nova gestão com padrão internacional e o diferenciassem do Terminal de Paranaguá e dos concorrentes da região, mostrando também uma relação de respeito e sustentabilidade com o entorno.\n\nMar e alto: o nome traz a natureza de um jeito pouco óbvio. O “alto” fala do calado privilegiado da região, motivo de orgulho local, e da ambição do terminal de alçar voos altos. A identidade foi construída para ser dinâmica, confiante, moderna e tecnológica, com orgulho regional e olhar global.\n\nProjeto desenvolvido na Arvore.cc, com Chris Vinti, Camila Aringhieri e João Noronha.",
+      en: "MARALTO is a new container terminal in Pontal do Paraná, Brazil. The challenge was to create a name and identity that would move the port away from the negative image it carried, mark the start of a new management with international standards, and set it apart from the Paranaguá Terminal and other regional competitors, while showing respect and care for its surroundings.\n\nCombining “mar” (sea) and “alto” (high), the name brings nature in through an unexpected door. “Alto” refers to the region's exceptional draft, a source of local pride, and to the terminal's ambition to aim high. The identity was built to feel dynamic, confident, modern and technological: regional pride with a global outlook.\n\nDeveloped at Arvore.cc with Chris Vinti, Camila Aringhieri and João Noronha."
+    } },
 
   { slug: "v2i", nome: "V2I", categoria: "branding", ano: "20XX", galeria: 4,
     local: { pt: "Cidade, UF", en: "City, Brazil" },
